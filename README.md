@@ -74,5 +74,5 @@ JavaScript, TypeScript, React, Next.js, Node.js, Express, GraphQL, REST APIs, My
     </picture>
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/wakoanindo/">Find me on LinkedIn</a>
+  <a href="https://www.linkedin.com/in/wakoanindo/"></a>
 </p>
