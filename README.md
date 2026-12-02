@@ -1,5 +1,3 @@
-# Hi, I'm Wako Anindo
-
 Software engineer working in React, TypeScript, Next.js and Node.js. I've shipped customer-facing features to production at Administrate and Andrual.
 
 Andrual's CTO put it this way in a public post: "Wako doesn't just write code; he owns it."
